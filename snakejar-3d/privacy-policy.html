@@ -7,112 +7,131 @@
     <style>
       body {
         margin: 0;
-        font-family: 'Trebuchet MS', 'Segoe UI', Roboto, sans-serif;
-        background: #f8fafc;
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        background: linear-gradient(180deg, #eff6ff 0%, #fffbeb 100%);
         color: #1e1b4b;
         line-height: 1.65;
       }
-      main {
-        max-width: 820px;
-        margin: 28px auto;
+      .wrap {
+        max-width: 780px;
+        margin: 40px auto;
+        padding: 32px;
         background: #ffffff;
         border: 2px solid #f59e0b;
         border-radius: 20px;
-        padding: 28px 26px;
-        box-shadow: 0 8px 24px rgba(30, 27, 75, 0.08);
+        box-shadow: 0 12px 32px rgba(30, 27, 75, 0.08);
       }
-      h1 { margin-top: 0; color: #3b0764; }
-      h2 { color: #581c87; margin-top: 24px; font-size: 1.15rem; }
-      ul { padding-left: 20px; }
+      h1 {
+        margin-top: 0;
+        color: #3b0764;
+      }
+      h2 {
+        margin-top: 28px;
+        color: #581c87;
+        font-size: 1.2rem;
+      }
+      a {
+        color: #2563eb;
+      }
       .meta {
-        display: inline-block;
-        background: #fef3c7;
-        border: 1.5px solid #f59e0b;
-        border-radius: 999px;
-        padding: 4px 14px;
-        font-weight: 700;
-        font-size: 0.88rem;
-        margin-bottom: 14px;
+        font-size: 0.9rem;
+        color: #64748b;
+        margin-bottom: 20px;
       }
-      a { color: #1d4ed8; }
     </style>
   </head>
   <body>
-    <main>
-      <span class="meta">Effective Date: December 11, 2026 &bull; Package: com.snakejar3d.game</span>
-      <h1>Privacy Policy for SnakeJar 3D</h1>
-      <p>
-        This Privacy Policy explains how <strong>SnakeJar 3D</strong> ("the Game", developed by
-        <strong>Amit Kumar Khandekar</strong>) handles device data, game progress, advertising, and
-        analytics. We do not require account registration and we do not directly collect names, home
-        addresses, or payment card numbers.
+    <main class="wrap">
+      <h1>Privacy Policy — SnakeJar 3D</h1>
+      <p class="meta">
+        Effective Date: December 11, 2026 &bull; Package ID: <code>com.snakejar3d.game</code> &bull;
+        Developer: Amit Kumar Khandekar
       </p>
 
-      <h2>1. Local Game Storage</h2>
       <p>
-        Your puzzle progress (unlocked levels, star ratings, coins, gems, unlocked snake skins and
-        jar styles, theme preference, audio/haptics settings, and daily reward streak) is stored
-        locally on your device via Android SharedPreferences / Capacitor Preferences. You can clear
-        your saved game data at any time from <strong>Settings &rarr; Reset Save Progress</strong> or
-        by clearing app storage on your device.
+        This Privacy Policy explains how <strong>SnakeJar 3D</strong> ("the Game", developed by Amit
+        Kumar Khandekar) collects, uses, and protects information when you use our mobile application.
       </p>
 
-      <h2>2. Advertising (Google AdMob &amp; Advertising ID)</h2>
+      <h2>1. Information Stored Locally on Your Device</h2>
       <p>
-        SnakeJar 3D uses <strong>Google AdMob</strong> to display adaptive banner ads, optional
-        rewarded video ads, and occasional between-level interstitial ads. Google AdMob and its
-        mediation partners may automatically collect and process device identifiers (including the
-        <strong>Android Advertising ID / AD_ID</strong>), IP address (for general country/region
-        delivery and fraud prevention), coarse diagnostics, and ad interaction metrics (impressions
-        and clicks).
+        SnakeJar 3D does not require an account, login, email, or phone number, and does not include
+        real-money In-App Purchases. Your game progress (current level, completed levels, stars,
+        virtual coins, gems, unlocked snake skins and jar styles, daily reward streak, and
+        audio/theme preferences) is saved locally on your device. You can reset progress inside
+        <strong>Settings &rarr; Reset Save Progress</strong>, and uninstalling the app removes local
+        save data unless backed up by your device's OS backup service.
       </p>
 
-      <h2>3. Europe / UK Consent &amp; Privacy Choices (Google UMP)</h2>
+      <h2>2. Advertising (Google AdMob)</h2>
       <p>
-        For players located in the European Economic Area (EEA), the United Kingdom, and
-        Switzerland, SnakeJar 3D integrates the <strong>Google User Messaging Platform (UMP) SDK</strong>
-        to present GDPR/UK consent choices before requesting ads. Where required by law, you can
-        review or update your consent preferences anytime from inside the app under
-        <strong>Settings &rarr; Privacy &amp; Ad Choices</strong>, or manage ad personalization in your
-        Android device settings (<em>Settings &rarr; Google &rarr; Ads</em>).
+        SnakeJar 3D displays adaptive banner, optional rewarded video, and occasional between-level
+        interstitial advertisements provided by <strong>Google AdMob</strong>. Google AdMob may
+        automatically collect and process device identifiers (including the Android Advertising ID /
+        <code>AD_ID</code>), approximate location (derived from IP address), ad impression/interaction
+        events, and app diagnostic data to deliver, measure, and prevent fraud or abuse in ads.
+      </p>
+      <p>
+        For players in the European Economic Area (EEA), the United Kingdom, and Switzerland,
+        SnakeJar 3D presents Google's User Messaging Platform (UMP) consent dialog so you can grant,
+        manage, or withdraw consent for personalized ads at any time via
+        <strong>Settings &rarr; Privacy &amp; Ad Choices</strong>.
       </p>
 
-      <h2>4. Analytics (Google Firebase Analytics)</h2>
+      <h2>3. Analytics (Google Analytics for Firebase)</h2>
       <p>
-        SnakeJar 3D uses <strong>Google Analytics for Firebase</strong> (<code>snakejar-3d</code>)
-        to measure anonymous gameplay quality, puzzle difficulty balance, crash-free stability, and
-        optional reward usage (such as level start/completion, failure reasons, virtual currency
-        balances, and screen views). Firebase Analytics uses an app-instance identifier and general
-        device/session metadata in accordance with Google's Privacy Policy:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
-          https://policies.google.com/privacy
-        </a>.
+        We use <strong>Google Analytics for Firebase</strong> (<code>snakejar-3d</code>) to
+        understand overall game balance and stability (for example: which levels are started,
+        completed, or failed, booster and virtual currency usage, ad outcome counts, and settings
+        usage). Firebase Analytics uses app instance identifiers and device metadata; it does not
+        collect your name, address, or personal contacts.
       </p>
 
-      <h2>5. Children's Privacy (13+)</h2>
+      <h2>4. Third-Party Privacy Policies</h2>
+      <ul>
+        <li>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+            >Google Privacy Policy</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://support.google.com/admob/answer/6128543"
+            target="_blank"
+            rel="noopener noreferrer"
+            >How Google uses data when you use partner apps (AdMob)</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://firebase.google.com/support/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Privacy and Security in Firebase</a
+          >
+        </li>
+      </ul>
+
+      <h2>5. Data Security &amp; Retention</h2>
       <p>
-        SnakeJar 3D is intended for general audiences aged <strong>13 and older</strong> and is not
-        directed toward children under 13 (or the minimum digital consent age in your jurisdiction).
-        We do not knowingly collect personal information from children under 13. If you believe a
-        child under 13 has provided personal data, please contact us so we can address it promptly.
+        Network transmissions made by Google AdMob and Firebase Analytics are encrypted in transit
+        (HTTPS/TLS). You can reset or opt out of personalized advertising anytime in your Android
+        device settings (<strong>Settings &rarr; Google &rarr; Ads</strong>) or in-app consent
+        settings where applicable.
       </p>
 
-      <h2>6. Data Security &amp; No Real-Money Purchases</h2>
+      <h2>6. Children's Privacy</h2>
       <p>
-        All analytics and ad requests are transmitted over encrypted HTTPS connections. SnakeJar 3D
-        does not sell personal data and does not contain real-money in-app purchases.
+        SnakeJar 3D is intended for a general audience aged 13 and above and is not knowingly
+        directed to children under 13. We do not knowingly collect personal information from children
+        under 13.
       </p>
 
-      <h2>7. Changes to This Policy</h2>
+      <h2>7. Changes &amp; Contact Us</h2>
       <p>
-        We may update this Privacy Policy from time to time to reflect app updates or regulatory
-        requirements. Any updates will be published at this URL with an updated Effective Date.
-      </p>
-
-      <h2>8. Contact Us</h2>
-      <p>
-        If you have any questions about privacy, data handling, or SnakeJar 3D, contact us at:
-        <a href="mailto:amitkumarkhandekar08@gmail.com">amitkumarkhandekar08@gmail.com</a>
+        We may update this Privacy Policy periodically as features change. If you have questions
+        about privacy or data practices in SnakeJar 3D, please contact us at:
+        <a href="mailto:amitkumarkhandekar08@gmail.com">amitkumarkhandekar08@gmail.com</a>.
       </p>
 
       <p><a href="./index.html">&larr; Back to SnakeJar 3D Home</a></p>
