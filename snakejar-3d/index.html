@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SnakeJar 3D — 3D Snake Untangle &amp; Jar Puzzle</title>
+    <meta
+      name="description"
+      content="Untangle colorful 3D coiled snakes, shatter 100 unique Glass Jar shapes, and conquer 1,000 brain-teasing puzzle levels offline or on the go!"
+    />
+    <meta property="og:title" content="SnakeJar 3D — 3D Snake Collector Puzzle" />
+    <meta property="og:description" content="100 Unique 3D Jars • 1,000 Brain-Teasing Levels • Play Offline!" />
+    <meta property="og:image" content="./feature.png" />
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <style>
+      :root {
+        --sky-top: #0284c7;
+        --sky-bot: #38bdf8;
+        --cream-top: #fffdf5;
+        --cream-bot: #fef3c7;
+        --gold-border: #f59e0b;
+        --gold-lip: #b45309;
+        --plum: #3b0764;
+        --muted: #6b21a8;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: 'Trebuchet MS', 'Nunito', 'Segoe UI', Roboto, sans-serif;
+        color: var(--plum);
+        background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bot) 55%, #fef3c7 100%);
+        min-height: 100vh;
+      }
+      .wrap {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 28px 18px 64px;
+      }
+      .hero-card {
+        background: linear-gradient(180deg, var(--cream-top), var(--cream-bot));
+        border: 3px solid var(--gold-border);
+        border-radius: 28px;
+        box-shadow: 0 8px 0 var(--gold-lip), 0 18px 36px rgba(30, 27, 75, 0.25);
+        padding: 28px;
+        text-align: center;
+      }
+      .hero-banner {
+        width: 100%;
+        border-radius: 20px;
+        border: 2.5px solid #f59e0b;
+        display: block;
+        margin-bottom: 22px;
+      }
+      .app-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-bottom: 14px;
+      }
+      .app-icon {
+        width: 84px;
+        height: 84px;
+        border-radius: 20px;
+        border: 3px solid var(--gold-border);
+        box-shadow: 0 4px 12px rgba(30, 27, 75, 0.25);
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(1.9rem, 5vw, 2.7rem);
+        font-weight: 900;
+        color: var(--plum);
+      }
+      .subtitle {
+        font-size: 1.05rem;
+        font-weight: 800;
+        color: var(--muted);
+        margin: 4px 0 0;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin: 24px 0;
+        text-align: left;
+      }
+      .feat {
+        background: #ffffff;
+        border: 2px solid #fde68a;
+        border-radius: 18px;
+        padding: 16px;
+      }
+      .feat h3 {
+        margin: 0 0 6px;
+        font-size: 1.05rem;
+        color: var(--plum);
+      }
+      .feat p {
+        margin: 0;
+        font-size: 0.92rem;
+        line-height: 1.5;
+        color: #4c1d95;
+      }
+      .links {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 22px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 900;
+        color: #ffffff;
+        background: linear-gradient(180deg, #4ade80, #22c55e, #15803d);
+        border: 2px solid #86efac;
+        box-shadow: 0 4px 0 #166534;
+      }
+      .btn-secondary {
+        background: linear-gradient(180deg, #a855f7, #7e22ce, #581c87);
+        border-color: #fbbf24;
+        box-shadow: 0 4px 0 #3b0764;
+      }
+      footer {
+        text-align: center;
+        margin-top: 26px;
+        font-size: 0.88rem;
+        font-weight: 700;
+        color: #1e1b4b;
+      }
+      footer a { color: #1e1b4b; }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero-card">
+        <img class="hero-banner" src="./feature.png" alt="SnakeJar 3D Feature Artwork" />
+        <div class="app-header">
+          <img class="app-icon" src="./icon.png" alt="SnakeJar 3D App Icon" />
+          <div style="text-align: left">
+            <h1>SnakeJar 3D</h1>
+            <p class="subtitle">100 Unique 3D Jars &bull; 1,000 Handcrafted Solvable Puzzles</p>
+          </div>
+        </div>
+
+        <div class="features">
+          <div class="feat">
+            <h3>Shatter 100 Unique 3D Glass Jars</h3>
+            <p>Every 10 levels unveils a brand-new sculpted 3D jar shape that shatters open cleanly as the puzzle begins.</p>
+          </div>
+          <div class="feat">
+            <h3>Untangle &amp; Color-Match Snakes</h3>
+            <p>Orbit the 3D knot, check clear exit arrows, and tap snakes free into matching Collector Jars or holding baskets.</p>
+          </div>
+          <div class="feat">
+            <h3>1,000 Levels &amp; Surprise Chests</h3>
+            <p>Crack open Mystery Surprise Chests every 15 levels, unlock skins &amp; jars, and play core levels offline anytime.</p>
+          </div>
+        </div>
+
+        <div class="links">
+          <a class="btn" href="mailto:amitkumarkhandekar08@gmail.com">Contact Support</a>
+          <a class="btn btn-secondary" href="./privacy-policy.html">Privacy Policy</a>
+        </div>
+      </section>
+
+      <footer>
+        &copy; 2026 SnakeJar 3D (`com.snakejar3d.game`) &bull;
+        <a href="./privacy-policy.html">Privacy Policy</a> &bull;
+        <a href="mailto:amitkumarkhandekar08@gmail.com">amitkumarkhandekar08@gmail.com</a>
+      </footer>
+    </main>
+  </body>
+</html>
